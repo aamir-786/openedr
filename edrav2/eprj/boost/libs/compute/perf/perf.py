@@ -10,6 +10,7 @@
 # driver script for boost.compute benchmarking. will run a
 # benchmark for a given function (e.g. accumulate, sort).
 
+import utils.session
 import os
 import sys
 import subprocess
